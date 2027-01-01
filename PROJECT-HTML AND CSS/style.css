@@ -244,3 +244,41 @@ main section h2 {
     text-align: center;
     color: #232f3e;
 }
+/* Shopping Cart Page */
+
+.cart-container {
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+.cart-container table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cart-container caption {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.cart-container th {
+    background-color: #232f3e;
+    color: white;
+    padding: 15px;
+    border: 1px solid #dddddd;
+}
+
+.cart-container td {
+    padding: 15px;
+    border: 1px solid #dddddd;
+    text-align: center;
+}
+
+.cart-container tfoot th {
+    background-color: orange;
+    color: black;
+}
