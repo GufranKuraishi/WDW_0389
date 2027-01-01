@@ -485,3 +485,56 @@ main section h2 {
 .product-card {
     box-sizing: border-box;
 }
+/* Final Website Improvements */
+
+/* Smooth Scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* Product Card Hover Effect */
+
+.product-card:hover {
+    border-color: orange;
+}
+
+
+/* Navigation Link Hover Effect */
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+
+/* Better Button Appearance */
+
+button,
+.product-card a,
+#banner a {
+    font-weight: bold;
+}
+
+
+/* Improve Keyboard Navigation */
+
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid orange;
+}
+
+
+/* Product Page Category Headings */
+
+#electronics h2,
+#fashion h2,
+#home h2,
+#books h2,
+#accessories h2 {
+    color: #232f3e;
+    text-align: center;
+}
