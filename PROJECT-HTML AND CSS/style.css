@@ -231,3 +231,16 @@ footer {
     padding: 20px;
     margin-top: 20px;
 }
+/* Product Page Categories */
+
+main section {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+main section h2 {
+    text-align: center;
+    color: #232f3e;
+}
