@@ -327,3 +327,161 @@ main section h2 {
 .form-buttons button {
     margin: 5px;
 }
+/* Responsive Design */
+
+/* Tablet Screens */
+
+@media (max-width: 1024px) {
+
+    /* Header */
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    /* Navigation Menu */
+
+    nav ul li {
+        margin: 8px;
+    }
+
+    /* Search Bar */
+
+    input[type="search"] {
+        width: 70%;
+    }
+
+    /* Product Cards */
+
+    .product-card {
+        width: 40%;
+    }
+
+    /* Contact Form */
+
+    .contact-container {
+        width: 75%;
+    }
+
+}
+
+
+/* Mobile Screens */
+
+@media (max-width: 600px) {
+
+    /* General Website */
+
+    body {
+        font-size: 14px;
+    }
+
+    /* Header */
+
+    header {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    header p {
+        font-size: 13px;
+    }
+
+    /* Navigation Menu */
+
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    nav ul li a {
+        display: block;
+        padding: 8px;
+    }
+
+    /* Search Bar */
+
+    input[type="search"] {
+        width: 90%;
+        margin-bottom: 10px;
+    }
+
+    /* Main Content */
+
+    main {
+        padding: 10px;
+    }
+
+    /* Promotional Banner */
+
+    #banner {
+        padding: 25px 10px;
+    }
+
+    #banner h2 {
+        font-size: 24px;
+    }
+
+    /* Shopping Categories */
+
+    #categories li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    #categories a {
+        display: block;
+    }
+
+    /* Product Cards */
+
+    .product-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-card {
+        width: 85%;
+        margin: 10px 0;
+    }
+
+    .product-card img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Contact Form */
+
+    .contact-container {
+        width: 85%;
+        padding: 15px;
+    }
+
+    /* Shopping Cart */
+
+    .cart-container {
+        padding: 10px;
+    }
+
+    .cart-container th,
+    .cart-container td {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    /* Footer */
+
+    footer {
+        padding: 15px;
+        font-size: 12px;
+    }
+
+}
+/* Product Card Box Sizing */
+
+.product-card {
+    box-sizing: border-box;
+}
